@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-7d3w3ltxaa-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/eurecomgpt-alex-2026-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-6d6608",
+    "chat_replies": 3,
+    "instance": "d641db68",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " be their tardention and lutter and\nWith her the to the lord, and creature,\nTut ",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "ff6585b1",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
